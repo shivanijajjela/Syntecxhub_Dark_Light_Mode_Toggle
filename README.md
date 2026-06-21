@@ -44,7 +44,7 @@ Dark-Light-Mode-Toggle/
 
 ## 🌐 Live Demo
 
-Add your GitHub Pages link here after deployment.
+https://shivanijajjela.github.io/Syntecxhub_Dark_Light_Mode_Toggle/
 
 ## 📚 Learning Outcomes
 
